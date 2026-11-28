@@ -1,0 +1,6 @@
+FINAL[[:space:]]PROJECT/public/assets/media/user-cup-croffle.jpg filter=lfs diff=lfs merge=lfs -text
+FINAL[[:space:]]PROJECT/public/assets/media/user-flatlay.jpg filter=lfs diff=lfs merge=lfs -text
+FINAL[[:space:]]PROJECT/public/assets/media/user-iced-latte.jpg filter=lfs diff=lfs merge=lfs -text
+FINAL[[:space:]]PROJECT/public/uploads/**/*.jpg filter=lfs diff=lfs merge=lfs -text
+FINAL[[:space:]]PROJECT/public/assets/media/cafein-film.mp4 filter=lfs diff=lfs merge=lfs -text
+FINAL[[:space:]]PROJECT/public/assets/media/user-cafe-interior.jpg filter=lfs diff=lfs merge=lfs -text

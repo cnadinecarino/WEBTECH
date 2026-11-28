@@ -1,0 +1,45 @@
+name: Deploy Final Project Preview
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "FINAL PROJECT/PREVIEW.html"
+      - "FINAL PROJECT/MENU_PREVIEW.html"
+      - "FINAL PROJECT/public/assets/**"
+      - ".github/workflows/final-project-pages.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+      - uses: actions/configure-pages@v5
+      - name: Assemble static preview
+        run: |
+          mkdir _site
+          cp "FINAL PROJECT/PREVIEW.html" _site/index.html
+          cp "FINAL PROJECT/MENU_PREVIEW.html" _site/menu.html
+          mkdir -p _site/public
+          cp -R "FINAL PROJECT/public/assets" _site/public/assets
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
