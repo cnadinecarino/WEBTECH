@@ -1,5 +1,4 @@
 -- Official menu supplied by the user. Prices in PHP. Initial stock is intentionally zero.
-USE cafein_redesign;
 INSERT INTO products (name,price,stock_quantity,image,created_at,category,variant,description,is_active) VALUES ('Double Shot Iced Shaken Espresso','140.00','0',NULL,CURRENT_TIMESTAMP,'Signature coffee','12 oz iced','Doppio espresso and half & half milk. Ask about syrup and sauce options.','1');
 INSERT INTO products (name,price,stock_quantity,image,created_at,category,variant,description,is_active) VALUES ('Double Shot Iced Shaken Espresso','170.00','0',NULL,CURRENT_TIMESTAMP,'Signature coffee','16 oz iced','Doppio espresso and half & half milk. Ask about syrup and sauce options.','1');
 INSERT INTO products (name,price,stock_quantity,image,created_at,category,variant,description,is_active) VALUES ('Caramel Latte','110.00','0',NULL,CURRENT_TIMESTAMP,'Signature coffee','12 oz hot / iced','','1');

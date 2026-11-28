@@ -1,54 +1,144 @@
-# CAFE!N Website and Point of Sale
+# CAFE!N Website and POS
 
-A responsive cafe website and role-protected point-of-sale system built with CodeIgniter 4, PHP 8.2, and MySQL/MariaDB.
+CAFE!N is a CodeIgniter 4 cafe website with a protected staff point-of-sale system. It provides a public landing page and menu, inventory and product management, customer and staff management, secure authentication, sale recording, printable receipts, and sales history.
 
-## Project preview
+## Technology
 
-Open [PREVIEW.html](PREVIEW.html) for an offline preview of the public landing page, or [MENU_PREVIEW.html](MENU_PREVIEW.html) for the complete cafe menu. The running application provides staff sign-in at `/login` and the POS at `/pos`.
+- PHP 8.2+
+- CodeIgniter 4.7
+- MySQL 8 or MariaDB 10.4+
+- HTML, CSS, and JavaScript
+- Composer
 
-## Local setup
+## Main features
 
-Requirements: PHP 8.2+, Composer, MySQL 8 or MariaDB 10.4+, and the PHP extensions `intl`, `mbstring`, `mysqli`, `gd`, and `fileinfo`.
+- Responsive public cafe website and database-backed menu
+- Administrator and staff authentication with hashed passwords
+- Role-protected routes for administrator-only operations
+- Product CRUD, inventory tracking, image processing, and archiving
+- Customer and staff account management
+- Transactional sale recording with stock validation
+- Printable receipts and joined sales history
+- CSRF protection, private response headers, and duplicate-sale protection
 
-```bash
-composer install
-cp .env.example .env
-php checks/preflight.php
-php spark cafein:install
-php spark serve --host 127.0.0.1 --port 8080
+## Project structure
+
+```text
+app/                 Application code, configuration, views, and migrations
+checks/              Preflight and project verification scripts
+database/            Manual SQL schema and menu seed
+public/              Web root, frontend assets, media, and uploads
+tests/               PHPUnit unit, database, session, and feature tests
+writable/            Runtime cache, logs, sessions, and temporary uploads
+.env.example         Safe environment configuration template
+START_HERE.md        Detailed local setup and usage guide
+VALIDATION.md        Validation commands and known environment limits
 ```
 
-Before running the installer, create an empty `cafein_redesign` database and update the database values in `.env`. On Windows Command Prompt, use `copy .env.example .env` instead of `cp`. The interactive installer creates the schema, seeds all 71 menu variants, and securely creates the first administrator account.
+## Local installation
 
-Open <http://localhost:8080/> after startup. Detailed XAMPP, Apache, manual SQL, upload, and first-login instructions are in [START_HERE.md](START_HERE.md).
+### Requirements
 
-## Production deployment
+Enable the PHP extensions `intl`, `mbstring`, `mysqli`, `gd`, and `fileinfo`. SQLite is also required for the automated database tests.
 
-Point the web server document root to `public/`, install dependencies with `composer install --no-dev --optimize-autoloader`, set `CI_ENVIRONMENT = production`, configure the production `app.baseURL` and database credentials through environment variables, run `php spark migrate --all`, and ensure `writable/` plus `public/uploads/` are writable. Never deploy `.env`; it is excluded by `.gitignore`.
+### Setup
 
-The offline HTML files are previews only. A production host must support PHP 8.2 and MySQL/MariaDB for authentication, inventory, customer management, and sales to work.
+1. Clone the repository and open the final-project directory:
 
-The project includes the full original cafe video, self-hosted fonts, the supplied menu image and 71 menu variants. No stock photography, generated cafe photos, invented reviews or hardcoded account passwords are included.
+   ```bash
+   git clone https://github.com/cnadinecarino/WEBTECH.git
+   cd "WEBTECH/FINAL PROJECT"
+   ```
 
-## Requirements mapping
+2. Install PHP dependencies:
 
-| Requirement | Implementation |
-| --- | --- |
-| Four-table database and relationships | `database/schema.sql`, CI migration in `app/Database/Migrations` |
-| Product CRUD / archive and image preparation | `Manage`, `UploadService`, `/admin/products` |
-| Customer CRUD | `Manage`, `/pos/customers` |
-| Staff CRUD, avatar preparation, hashed passwords | `Manage`, `UploadService`, `/admin/staff` |
-| Authentication and protected management pages | `Auth`, `AuthService`, `StaffAuth`, route filters |
-| Record sale, optional customer, stock validation | `SaleService`, `/pos/record-sale` |
-| Sales history and required joined information | `Pos`, `/pos/sales`, required foreign keys plus historical snapshots |
+   ```bash
+   composer install
+   ```
 
-See [VALIDATION.md](VALIDATION.md) for checks and runtime limits. Cafe media attribution and source status are in `public/assets/media/SOURCES.md`.
+3. Copy the environment template:
 
-## Verification
+   ```text
+   Windows: copy .env.example .env
+   macOS/Linux: cp .env.example .env
+   ```
+
+4. Create an empty MySQL database named `cafein_redesign` with `utf8mb4_unicode_ci` collation.
+
+5. Update the database values and `app.baseURL` in `.env`. Never commit this file.
+
+6. Verify the environment and install the application:
+
+   ```bash
+   php checks/preflight.php
+   php spark cafein:install
+   ```
+
+   The installer creates the tables, seeds the 71 menu variants, and generates the initial administrator password. Save the generated password.
+
+7. Start the development server:
+
+   ```bash
+   php spark serve --host 127.0.0.1 --port 8080
+   ```
+
+8. Open `http://localhost:8080/`. Staff sign-in is available at `/login`, and the POS begins at `/pos`.
+
+All products intentionally start with zero stock. An administrator must enter the real inventory before recording sales.
+
+## Manual database installation
+
+If the Spark installer cannot be used, import these files into a fresh database in order:
+
+1. `database/schema.sql`
+2. `database/menu_seed.sql`
+
+Then run `php spark cafein:admin` to create the first administrator. Do not run the migration installer after manually importing the same schema.
+
+## Testing and validation
+
+Run the primary PHP test suite:
 
 ```bash
 php vendor/bin/phpunit --filter "PosFlowTest|FieldsTest|HealthTest"
+```
+
+Run the project checks:
+
+```bash
+php checks/preflight.php
+python checks/verify_project.py
 node checks/client_check.cjs
 ```
 
-Run `php checks/preflight.php` before installing or deploying. The test suite covers authorization, price calculation, stock transactions, overselling protection, replay protection, and historical sale records.
+Node and Python are used only by the optional verification scripts, not by the running website.
+
+## Deployment
+
+Point the web server document root to `public/` whenever the hosting provider supports it. On shared hosting where that is not possible, keep the included root and public `.htaccess` files and configure the root rewrite for the chosen directory layout.
+
+For production:
+
+- Set `CI_ENVIRONMENT = production`.
+- Set `app.baseURL` to the exact HTTPS URL with a trailing slash.
+- Use the hosting provider's exact database hostname, name, username, and password.
+- Ensure `writable/`, `public/uploads/products/`, and `public/uploads/avatars/` are writable.
+- Keep `.env`, logs, sessions, and credentials out of version control.
+
+InfinityFree has a 10 MB per-file hosting limit. The included cafe video is slightly larger than that limit and must be compressed below 10 MB or hosted by a dedicated video provider before deployment there.
+
+## Documentation
+
+- [Detailed setup and operation guide](START_HERE.md)
+- [Validation report and commands](VALIDATION.md)
+- [Media attribution and source notes](public/assets/media/SOURCES.md)
+- [Offline landing-page preview](PREVIEW.html)
+- [Offline menu preview](MENU_PREVIEW.html)
+
+## Security
+
+The repository contains no production `.env` file or hardcoded account password. Create administrator credentials during installation, change the initial password after signing in, and never commit hosting or database credentials.
+
+## License
+
+The CodeIgniter application framework is distributed under the MIT License. See [LICENSE](LICENSE) for details. Cafe branding and supplied media remain subject to their respective ownership and source terms.

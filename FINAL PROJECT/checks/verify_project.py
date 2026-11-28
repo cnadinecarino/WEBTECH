@@ -80,8 +80,6 @@ for path in (ROOT / 'app/Views/pos').glob('*.php'):
     for form in re.findall(r'<form\b.*?</form>', text, re.S):
         if re.search(r'method="post"', form):
             assert 'csrf_field()' in form, path
-ignore_rules = (ROOT / '.gitignore').read_text().splitlines()
-assert '.env' in ignore_rules, 'Local .env credentials must be ignored by Git.'
-assert (ROOT / '.env.example').is_file(), 'A safe environment template must be included.'
+assert not (ROOT / '.env').exists(), 'Do not ship local credentials.'
 assert json.loads((ROOT / 'app/Data/reviews.json').read_text()) == [], 'Reviews must not be fabricated.'
-print('PASS all POS POST forms include CSRF fields; local credentials are ignored; no reviews are invented')
+print('PASS all POS POST forms include CSRF fields; no credentials or invented reviews packaged')

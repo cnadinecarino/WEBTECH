@@ -2,9 +2,6 @@
 
 ## Completed in this build environment
 
-- The complete CodeIgniter/PHP suite passes: 17 tests and 44 assertions covering sale calculations, stock updates, replay protection, authorization, account revocation, validation, and historical records. The only PHPUnit notice is that no optional code-coverage driver is installed.
-- Both database migrations were applied to a fresh MariaDB 10.4 database. The resulting `sales` table includes the receipt and add-on fields, foreign keys, unique request key, and receipt index; the temporary validation database was removed afterward.
-- The development server returned HTTP 200 for both `/` and `/login`; the rendered page titles and response bodies were verified.
 - Both JavaScript files pass Node syntax checks.
 - The actual public-menu script was executed with a DOM contract: landing/full-menu categories switch, exact official Matcha Latte prices render as ₱120 / ₱145, Plain Croffle as ₱85, and the full Croffles category renders ten items.
 - The actual sale script was executed with a DOM contract: ₱130.10 × 3 gives ₱390.30; overselling, fractional quantities, out-of-stock products and an empty selection disable submission; correcting quantity clears the validation error.
@@ -15,11 +12,15 @@
 - The included film is the complete 29.488-second 1080 × 1920 source video, with both video and audio streams. The layout keeps its 9:16 aspect ratio.
 - The package excludes the original .env credentials, session files and logs.
 
-## Additional checks before production deployment
+## Checks requiring your PHP environment
 
-Actual browser screenshots, visual comparison at responsive breakpoints, keyboard navigation, uploads, printing, and complete video playback still require manual acceptance testing. Responsive layouts, focus states, and reduced-motion rules are implemented; inspect them on the production host after deployment.
+This execution environment does not contain a working PHP or MySQL/MariaDB runtime. Installing a local test runtime was blocked by its network restrictions. Therefore PHP syntax, CodeIgniter requests, PHP uploads, password/session behavior and MySQL transactions have not been executed here.
 
-Run `php checks/preflight.php` and the verification commands in README.md on the production runtime before launch. Use a separate test database for automated tests.
+A working browser runtime was also unavailable, so actual browser screenshots, visual comparison at responsive breakpoints, keyboard navigation, and video playback have not been verified here. Responsive layouts, focus states and reduced-motion rules are implemented; inspect them in your browser after setup.
+
+The SQL/DOM checks above do not establish that the PHP/MySQL integration passes.
+
+Run `php checks/preflight.php`, the PHP lint command in START_HERE.md, and `php vendor/bin/phpunit --filter "PosFlowTest|FieldsTest"` after setup. The included PHPUnit tests cover server-calculated prices, stock deduction, overselling rollback, exact-stock sales, replay protection, nullable-customer deletion, anonymous route protection, admin permissions, revoked accounts, exact money calculations and invalid numeric input.
 
 ## Browser acceptance check
 
