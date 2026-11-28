@@ -44,19 +44,23 @@ class Pos extends BaseController
                 throw new \InvalidArgumentException('Maximum 30 items per transaction.');
             }
 
-            $receiptId = bin2hex(random_bytes(8)); // shared across all items
+            $requestKey = (string) ($post['request_key'] ?? '');
+            $receiptId = substr(hash('sha256', $requestKey), 0, 16);
             $service   = new \App\Services\SaleService();
             $ids       = [];
 
-            foreach ($cart as $item) {
+            foreach ($cart as $index => $item) {
                 $ids[] = $service->record($staffId, array_merge($post, [
                     'product_id'  => $item['product_id'] ?? '',
                     'quantity'    => $item['quantity']   ?? 1,
                     'addons_note' => $item['addons_note'] ?? '',
                     'addons_total_cents' => (int) ($item['addons_total_cents'] ?? 0),
                     'receipt_id'  => $receiptId,
+                    'line_number' => $index + 1,
                 ]));
             }
+
+            session()->set('sale_nonces', array_values(array_diff((array) session('sale_nonces'), [$requestKey])));
 
             return redirect()->to(site_url('pos/receipt/' . $receiptId))->with('success', count($ids) . ' item' . (count($ids) > 1 ? 's' : '') . ' recorded. Stock has been updated.');
         } catch (\InvalidArgumentException $e) {

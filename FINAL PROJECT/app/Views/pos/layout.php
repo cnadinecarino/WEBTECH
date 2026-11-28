@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= esc($title) ?> · CAFE!N POS</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="<?= base_url('assets/logo-cup.png') ?>" type="image/png"><link rel="stylesheet" href="<?= base_url('assets/pos.css') ?>"><script src="<?= base_url('assets/pos.js') ?>" defer></script></head>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title><?= esc($title) ?> · CAFE!N POS</title><meta name="robots" content="noindex,nofollow"><link rel="icon" href="<?= base_url('assets/logo-cup.png') ?>" type="image/png"><link rel="stylesheet" href="<?= base_url('assets/pos.css') ?>"><script src="<?= base_url('assets/pos.js') ?>?v=4" defer></script></head>
 <body class="pos-app"><a class="skip-link" href="#workspace">Skip to workspace</a>
 <aside class="sidebar" id="pos-nav"><a class="pos-brand" href="<?= site_url('pos') ?>">CAFE!N<span>Point of sale</span></a>
 <nav aria-label="POS navigation">

@@ -98,7 +98,17 @@ if (grid) {
 
     /* ── Apply a chosen variant ──────────────────────── */
     function applyVariant(v) {
-        selectedVariant = { id: v.id, name: v.name, variant: v.variant, price: parseFloat(v.price), stock: parseInt(v.stock_quantity, 10), image: v.image || '' };
+        selectedVariant = {
+            id: v.id,
+            name: v.name,
+            variant: v.variant,
+            price: parseFloat(v.price),
+            stock: parseInt(v.stock_quantity, 10),
+            image: selectedTile?.querySelector('.tile-img img')?.currentSrc
+                || selectedTile?.querySelector('.tile-img img')?.src
+                || selectedTile?.dataset.image
+                || '',
+        };
         if (unitPrice)  unitPrice.textContent  = fmt(selectedVariant.price);
         if (qtyInput)   { qtyInput.max = selectedVariant.stock; if (parseInt(qtyInput.value, 10) > selectedVariant.stock) qtyInput.value = selectedVariant.stock; }
         if (stockHint)  stockHint.textContent  = selectedVariant.name + (selectedVariant.variant ? ' · ' + selectedVariant.variant : '') + ' — ' + selectedVariant.stock + ' in stock.';

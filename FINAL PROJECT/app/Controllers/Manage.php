@@ -36,9 +36,16 @@ class Manage extends BaseController
             if (!in_array($category, ['Signature coffee', 'Classic coffee', 'Non-coffee', 'Refreshers', 'Croffles', 'Customs'], true)) {
                 throw new \InvalidArgumentException('Select a valid category.');
             }
+            $variant = Fields::text($this->request->getPost('variant'), 'Size / variant', 60, false);
+            $duplicateBuilder = db_connect()->table('products')
+                ->where('name', $name)->where('category', $category)->where('variant', $variant);
+            if ($id) $duplicateBuilder->where('id !=', $id);
+            if ($duplicateBuilder->countAllResults() > 0) {
+                throw new \InvalidArgumentException('A product with the same name, category, and variant already exists.');
+            }
             $data = [
                 'name' => $name, 'price' => Fields::decimal($price), 'category' => $category,
-                'variant' => Fields::text($this->request->getPost('variant'), 'Size / variant', 60, false),
+                'variant' => $variant,
                 'stock_quantity' => Fields::integer($this->request->getPost('stock_quantity'), 'Stock quantity'),
                 'description' => Fields::text($this->request->getPost('description'), 'Description', 500, false),
                 'is_active' => $this->request->getPost('is_active') ? 1 : 0,
@@ -83,6 +90,12 @@ class Manage extends BaseController
             if ($id) $this->row('customers', $id);
             $email = Fields::text($this->request->getPost('email'), 'Email', 100);
             if (!filter_var($email, FILTER_VALIDATE_EMAIL)) throw new \InvalidArgumentException('Enter a valid customer email address.');
+            $email = strtolower($email);
+            $duplicateBuilder = db_connect()->table('customers')->where('email', $email);
+            if ($id) $duplicateBuilder->where('id !=', $id);
+            if ($duplicateBuilder->countAllResults() > 0) {
+                throw new \InvalidArgumentException('A customer with this email address already exists.');
+            }
             $phone = Fields::text($this->request->getPost('phone'), 'Phone', 20, false);
             if ($phone !== '' && !preg_match('/^[0-9+() .-]{5,20}$/D', $phone)) throw new \InvalidArgumentException('Enter a valid phone number.');
             $data = ['full_name' => Fields::text($this->request->getPost('full_name'), 'Full name', 100), 'email' => $email, 'phone' => $phone];

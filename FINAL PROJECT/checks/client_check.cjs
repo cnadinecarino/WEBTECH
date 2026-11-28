@@ -27,6 +27,7 @@ class Element {
     setAttribute(key, value) { this.attributes[key] = value; }
     getAttribute(key) { return this.attributes[key]; }
     addEventListener(key, callback) { this.events[key] = callback; }
+    querySelector() { return null; }
     querySelectorAll() { return []; }
     setCustomValidity(value) { this.validationMessage = value; }
 }

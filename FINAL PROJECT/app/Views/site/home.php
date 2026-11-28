@@ -13,8 +13,8 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="<?= base_url('assets/site.css') ?>">
-    <script src="<?= base_url('assets/site.js') ?>" defer></script>
+    <link rel="stylesheet" href="<?= base_url('assets/site.css') ?>?v=4">
+    <script src="<?= base_url('assets/site.js') ?>?v=4" defer></script>
 </head>
 <body class="cafe-site <?= $menuOnly ? 'menu-page' : '' ?>">
 <a class="skip-link" href="#main">Skip to content</a>

@@ -11,6 +11,9 @@ Options -Indexes
 	Options +FollowSymlinks
 	RewriteEngine On
 
+	# Use the CAFE!N cup logo as the default browser favicon.
+	RewriteRule ^favicon\.ico$ assets/logo-cup.png [L,NC]
+
 	# If you installed CodeIgniter in a subfolder, you will need to
 	# change the following line to match the subfolder you need.
 	# http://httpd.apache.org/docs/current/mod/mod_rewrite.html#rewritebase

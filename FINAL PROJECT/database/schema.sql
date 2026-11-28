@@ -46,10 +46,13 @@ CREATE TABLE sales (
  variant VARCHAR(60) NOT NULL,
  customer_name VARCHAR(100),
  staff_name VARCHAR(100) NOT NULL,
+ addons_note VARCHAR(255),
+ receipt_id VARCHAR(16),
  request_key VARCHAR(64) NOT NULL UNIQUE,
  FOREIGN KEY (product_id) REFERENCES products(id) ON DELETE RESTRICT,
  FOREIGN KEY (customer_id) REFERENCES customers(id) ON DELETE SET NULL,
  FOREIGN KEY (sold_by) REFERENCES users(id) ON DELETE RESTRICT,
  INDEX sales_created_at (created_at),
+ INDEX sales_receipt_id (receipt_id),
  CHECK (quantity > 0), CHECK (total_price > 0)
 ) ENGINE=InnoDB;
