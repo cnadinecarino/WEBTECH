@@ -1,0 +1,8 @@
+Options -Indexes
+<FilesMatch "(?i)^(\.env.*|composer\.(json|lock)|spark|env|.*\.(sql|md|log|bak))$">
+    Require all denied
+</FilesMatch>
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^(app|vendor|writable|tests|database|checks|docs)(/|$) - [F,L,NC]
+</IfModule>

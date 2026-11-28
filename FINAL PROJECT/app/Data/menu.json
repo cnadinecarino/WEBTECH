@@ -1,0 +1,685 @@
+{
+  "source": "Official menu image supplied by the user, November 2026.",
+  "categories": [
+    "Signature coffee",
+    "Classic coffee",
+    "Non-coffee",
+    "Refreshers",
+    "Croffles"
+  ],
+  "items": [
+    {
+      "name": "Double Shot Iced Shaken Espresso",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "140.00",
+      "description": "Doppio espresso and half & half milk. Ask about syrup and sauce options.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Double Shot Iced Shaken Espresso",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "170.00",
+      "description": "Doppio espresso and half & half milk. Ask about syrup and sauce options.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Caramel Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Caramel Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Hazelnut Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Hazelnut Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Cinnamon Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Cinnamon Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "135.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Caramel Macchiato",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "125.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Caramel Macchiato",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "145.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Nutella Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Nutella Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Einspanner Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Einspanner Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Spanish Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Spanish Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Salted Caramel Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Salted Caramel Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Biscoff Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Biscoff Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Biscoff Cloud",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Biscoff Cloud",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "170.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Sea Salt Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Sea Salt Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Yogurt Espresso",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "White Chocolate Mocha",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "White Chocolate Mocha",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Cafe Mocha",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Cafe Mocha",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Latte",
+      "category": "Signature coffee",
+      "variant": "12 oz hot / iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Latte",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "170.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Dirty Matcha",
+      "category": "Signature coffee",
+      "variant": "12 oz iced",
+      "price": "150.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Dirty Matcha",
+      "category": "Signature coffee",
+      "variant": "16 oz iced",
+      "price": "170.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Americano",
+      "category": "Classic coffee",
+      "variant": "Hot",
+      "price": "80.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Americano",
+      "category": "Classic coffee",
+      "variant": "Iced",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Flat White",
+      "category": "Classic coffee",
+      "variant": "Hot",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Latte",
+      "category": "Classic coffee",
+      "variant": "Hot",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Latte",
+      "category": "Classic coffee",
+      "variant": "Iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Cappuccino",
+      "category": "Classic coffee",
+      "variant": "Hot",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Signature Hot Chocolate",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Signature Hot Chocolate",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Matcha Latte",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Matcha Latte",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "145.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "White Mocha Matcha",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "White Mocha Matcha",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "170.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Matcha",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Matcha",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "185.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Matcha Cream Cheese",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "165.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Matcha Cream Cheese",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "180.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Milk",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Milk",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "145.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Mixed Berry Milk",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Mixed Berry Milk",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "130.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Oreo Milk",
+      "category": "Non-coffee",
+      "variant": "Hot",
+      "price": "90.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Oreo Milk",
+      "category": "Non-coffee",
+      "variant": "Iced",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Mixed Berry Lemonade",
+      "category": "Refreshers",
+      "variant": "Hot",
+      "price": "90.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Mixed Berry Lemonade",
+      "category": "Refreshers",
+      "variant": "Iced",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Lemon Mint Breeze",
+      "category": "Refreshers",
+      "variant": "Hot",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Lemon Mint Breeze",
+      "category": "Refreshers",
+      "variant": "Iced",
+      "price": "140.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Peach Oolong Tea",
+      "category": "Refreshers",
+      "variant": "Hot",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Peach Oolong Tea",
+      "category": "Refreshers",
+      "variant": "Iced",
+      "price": "120.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Plain",
+      "category": "Croffles",
+      "variant": "Classic",
+      "price": "85.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Classic Chocolate",
+      "category": "Croffles",
+      "variant": "Classic",
+      "price": "100.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Classic Nutella",
+      "category": "Croffles",
+      "variant": "Classic",
+      "price": "105.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Classic Biscoff",
+      "category": "Croffles",
+      "variant": "Classic",
+      "price": "110.00",
+      "description": "",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Nutella Alcapone",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "130.00",
+      "description": "Whipped cream, almonds, Nutella.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "S’mores",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "130.00",
+      "description": "Whipped cream, marshmallow, Nutella, crushed grahams.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Strawberry Whip",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "135.00",
+      "description": "Whipped cream, strawberry jam, white mocha sauce.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Biscoff Overload",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "135.00",
+      "description": "Whipped cream, Biscoff sauce, biscuit.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Oreo Dream",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "135.00",
+      "description": "Whipped cream, crushed Oreo, chocolate sauce.",
+      "image": null,
+      "is_active": 1
+    },
+    {
+      "name": "Banatella",
+      "category": "Croffles",
+      "variant": "Premium",
+      "price": "135.00",
+      "description": "Whipped cream, banana, Nutella.",
+      "image": null,
+      "is_active": 1
+    }
+  ],
+  "customs": [
+    {
+      "name": "Flavored syrup",
+      "price": 30
+    },
+    {
+      "name": "Caramel drizzle",
+      "price": 40
+    },
+    {
+      "name": "Matcha / Coffee",
+      "price": 50
+    },
+    {
+      "name": "Splash / Breve",
+      "price": 20
+    },
+    {
+      "name": "Whipped cream",
+      "price": 30
+    },
+    {
+      "name": "Cream cheese foam",
+      "price": 30
+    },
+    {
+      "name": "Espresso",
+      "price": 40
+    },
+    {
+      "name": "Oat",
+      "price": 40
+    }
+  ]
+}
